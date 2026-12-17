@@ -40,6 +40,7 @@ description: 维护 Wenye Yu 的 Virlus.github.io 学术主页与项目页面。
 - 首页照片旁不显示 Shanghai, China 等地点，保留摄影署名。
 - Email、Scholar、GitHub、Twitter / X 以并排的 logo 加文字链接呈现，统一沿用 Editorial 配色，包括已访问、悬停和焦点状态；手机宽度也应检查并允许自然换行。
 - Honors 包含 ARMADA 的 IROS 2025 HRII Workshop Best Paper Award（2025.10）与 Learning H-Infinity Locomotion Control 的 CoRL 2024 LocoLearn Workshop Best Poster Award（2024.11），保持与论文记录的奖项名称一致。Service 简洁说明曾为 ICLR、ICRA、RA-L 审稿，不限定具体年份。
+- VaM 与 RoboRSI 已中稿 ICLR 2027：`main.bib` 中为 `@inproceedings`，会议信息写全称 International Conference on Learning Representations (ICLR)。VaM 项目页论文标题下方以酒红胶囊徽章高亮 “ICLR 2027”。
 - VaM 项目页的 arXiv、Code、Twitter 资源按钮使用左右双色徽章样式：左侧白底 logo，右侧以 logo 的品牌主色为背景；适配手机排列。
 - 项目卡片中的视频预览静音、自动、循环、行内播放：`autoplay muted loop playsinline`，保留手动暂停能力。ARMADA 使用 `previewvideo` 字段；此规则适用于所有同用途项目预览，不限于 ARMADA。
 - 上述是本仓库的长期偏好；用户后续明确改变要求时同步更新。

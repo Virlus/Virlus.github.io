@@ -18,3 +18,5 @@ nav.sidebar>div ul{list-style:none;margin:0;padding:0}nav.sidebar>div li{margin:
 #asynchronous-online-training>figure{width:70%;max-width:616px;margin-left:auto;margin-right:auto}
 
 .experiment-setting{max-width:1000px;margin:22px 0 34px;color:var(--muted);font-size:20px;line-height:1.7}.experiment-setting p+p{margin-top:18px}.experiment-setting strong,.case-context strong{color:var(--ink);font-weight:600}.case-context{font-size:19px;line-height:1.65;margin-bottom:30px;max-width:1000px;color:var(--muted)}.case-context p+p{margin-top:14px}@media(max-width:800px){.experiment-setting{font-size:20px}.case-context{font-size:19px}}
+
+.venue-badge{display:inline-flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:22px auto 4px;padding:8px 18px;border:1px solid #c9a58e;border-radius:999px;background:#f4e6da;color:#6b3d27;font-family:Arial,sans-serif;font-size:17px;line-height:1.4}.venue-badge strong{color:#8b0000;font-weight:700;letter-spacing:.04em}@media(max-width:800px){.venue-badge{font-size:15px;padding:8px 14px;border-radius:14px}}
