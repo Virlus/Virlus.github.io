@@ -9,7 +9,7 @@ import type {
 export const SITE: SiteConfig = {
   title: "Wenye Yu",
   description:
-    "Robotics and Embodied AI. Ph.D. student at Shanghai Jiao Tong University.",
+    "Robotics and Embodied AI. Ph.D. student at Shanghai Jiao Tong University and Shanghai Innovation Institute.",
   href: "https://virlus.github.io/",
   author: "Wenye Yu",
   dir: "ltr",
