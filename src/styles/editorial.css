@@ -28,7 +28,6 @@ body.editorial .editorial-container {
 }
 
 .editorial a {
-  color: var(--primary);
   background-image: none;
   text-decoration: none;
 }
@@ -83,9 +82,6 @@ body.editorial .editorial-skip:focus {
   letter-spacing: 0.1em;
 }
 
-body.editorial .editorial-nav-links a {
-  color: var(--editorial-body);
-}
 
 .editorial-theme {
   display: inline-flex;
@@ -156,9 +152,6 @@ body.editorial .profile-links-text {
   font-size: 0.85rem;
 }
 
-body.editorial .profile-links-text a:any-link {
-  color: var(--primary);
-}
 .editorial-portrait {
   width: 240px;
   justify-self: center;
@@ -270,9 +263,6 @@ body.editorial .publication-title {
   font-weight: 700;
   line-height: 1.4;
 }
-body.editorial .publication-title a {
-  color: var(--foreground);
-}
 body.editorial .bibliography-authors {
   color: var(--editorial-body);
   font-size: 0.9rem;
@@ -338,9 +328,6 @@ body.editorial .editorial-honors li:first-child {
   color: var(--muted-foreground);
   font-family: var(--font-sans);
   font-size: 0.7rem;
-}
-body.editorial .editorial-footer a {
-  color: var(--muted-foreground);
 }
 
 @media (width < 64rem) {

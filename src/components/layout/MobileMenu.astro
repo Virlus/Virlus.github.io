@@ -76,6 +76,11 @@ import ThemeOptions from "./ThemeOptions.astro"
 </script>
 
 <style>
+  a[data-nav-link][aria-current],
+  a[data-nav-link][aria-current]:hover {
+    background-color: color-mix(in oklab, var(--research-link) 12%, var(--background));
+  }
+
   .mobile-menu-trigger {
     @media (width >= 40rem) {
       display: none;

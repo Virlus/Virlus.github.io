@@ -128,32 +128,24 @@ prose-content {
   }
 }
 
-/* Text links share one readable default, accent hover/focus treatment, and
-   explicit active/visited states. Button-, badge-, and chip-shaped links keep
-   their component-specific decoration and colors. */
-prose-content a,
-a[data-link][data-underline] {
-  --underline: var(--muted-foreground);
-  --underline-wipe: currentColor;
-  color: var(--foreground);
-  text-decoration-line: underline;
+/* Keep text links recognizable across navigation, prose and publication lists.
+   Filled controls have their own foreground/background pairs. */
+body a:any-link:not([data-button], [data-badge], [data-chip]),
+body a:any-link:not([data-button], [data-badge], [data-chip]):is(:hover, :focus-visible, :active, :visited) {
+  color: var(--research-link);
 }
 
-prose-content a:visited,
-a[data-link][data-underline]:visited {
-  color: var(--foreground);
+prose-content a,
+a[data-link][data-underline] {
+  --underline: currentColor;
+  --underline-wipe: currentColor;
+  text-decoration-line: underline;
 }
 
 prose-content a:is(:hover, :focus-visible),
 a[data-link][data-underline]:is(:hover, :focus-visible) {
-  color: var(--accent);
   text-decoration-line: none;
   text-decoration-color: currentColor;
-}
-
-prose-content a:active,
-a[data-link][data-underline]:active {
-  color: var(--foreground);
 }
 
 @media (prefers-reduced-motion: reduce) {
