@@ -57,9 +57,7 @@ const links = [...pub.links].sort((a, b) => {
     </div>
   )}
   <div class="publication-body">
-    <h3 class="publication-title">
-      {pub.mainUrl ? <Link href={pub.mainUrl} external underline>{pub.title}</Link> : pub.title}
-    </h3>
+    <h3 class="publication-title">{pub.title}</h3>
     <p class="bibliography-authors" set:html={authors} />
     {(pub.publisher || pub.year) && (
       <p class="bibliography-details">
